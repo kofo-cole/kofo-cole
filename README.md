@@ -19,9 +19,9 @@ I have spent five years running IT, most of it as the only person doing it. I su
 
 ## ⭐ Worth a look
 
-| Repo | What it is |
+| Repo | What it is | 
 |------|-----------|
-| [wagtail-cms-training-site](https://github.com/kofo-cole/wagtail-cms-training-site) | A site built to teach Wagtail CMS to editors, moderators and administrators. Python, and the reason I care about documentation. |
+| [A-Guide-To-Start-Contributing-To-Wagtail]((https://github.com/wagtail/outreachy/tree/main/2023/Cole%20Kofoworola) | A site built to teach Wagtail CMS to editors, moderators and administrators. Python, and the reason I care about documentation. |
 | [outreachy](https://github.com/kofo-cole/outreachy) | A fork of Wagtail's Outreachy participation repo, from my open source work in 2023. |
 | [alx-lowlevelprogramming](https://github.com/kofo-cole/alx-lowlevelprogramming) | C, from the ALX programme. |
 
